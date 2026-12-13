@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Медвежий угол — глэмпинг в сосновом лесу</title>
-<meta name="description" content="Глэмпинг «Медвежий угол» в сосновом лесу Липецкой области: A-frame и Barnhouse, баня, беседки с грилем. Бронирование: 8 905 688-06-11.">
+<meta name="description" content="Глэмпинг «Медвежий угол» в сосновом лесу Липецкой области: A-frame и Barnhouse, баня, беседки с печью-камином. Бронирование: 8 960 144-77-55.">
 <meta name="theme-color" content="#0e0f11">
 <meta property="og:title" content="Медвежий угол — спрячься от городской суеты">
 <meta property="og:image" content="hero-hammock-wide.webp">
@@ -46,8 +46,8 @@ p{margin:0;text-wrap:pretty}
 .sec{padding-top:110px;padding-bottom:110px}
 .muted{color:var(--muted)}
 .lead{font-size:17px;color:var(--muted);max-width:56ch}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 48px;margin-bottom:48px}
-.head p{max-width:46ch}
+.head{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:36px}
+.head p{max-width:65ch;font-weight:400;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:12px 14px 12px 26px;border-radius:999px;background:var(--gold);color:var(--gold-ink);font:700 15px var(--body);text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background .25s cubic-bezier(.2,.8,.2,1),transform .25s cubic-bezier(.2,.8,.2,1)}
 .btn:hover{background:#e0bd86;transform:translateY(-1px)}
 .btn .ar{width:30px;height:30px;border-radius:50%;background:var(--gold-ink);color:var(--gold);display:inline-flex;align-items:center;justify-content:center}
@@ -73,7 +73,7 @@ p{margin:0;text-wrap:pretty}
 .menu a{padding:9px 16px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;color:#ddd8cf}
 .menu a:hover{background:rgba(242,238,231,.1);color:#fff}
 .nav-r{display:flex;align-items:center;gap:16px}
-.tel{font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.tel{font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;display:flex;flex-direction:column;gap:2px;line-height:1.35}.tel a{text-decoration:none}.tel a+a{font-size:12px;font-weight:500;opacity:.8}
 .burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(14,15,17,.42);backdrop-filter:blur(14px);color:#fff;cursor:pointer;align-items:center;justify-content:center}
 .burger svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
 /* всё на одной оси по центру: название → слоган → строка → кнопка → бронь */
@@ -159,7 +159,7 @@ html.fx .final>img{scale:var(--fs,1.2)}
 .ico svg{width:20px;height:20px;stroke-width:1.6}
 .perk b{display:block;font-weight:700;margin-bottom:2px}
 .perk span{font-size:14px;color:var(--muted)}
-.perk div>span{font-size:15px;line-height:1.5;color:var(--gold-text);font-weight:700}
+.perk div>span{display:block;font-size:14px;line-height:1.5;color:var(--muted);font-weight:400}
 
 /* карточки домов */
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -417,6 +417,17 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
   .asheet .mbody{padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px))}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Правила перед бронированием */
+#booking-rules{z-index:2100}
+.rules-sheet{display:flex;flex-direction:column;width:min(760px,100%);max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);overflow:hidden;padding:26px;gap:12px}
+.rules-sheet h2{font-size:clamp(23px,4vw,32px);padding-right:44px}
+.rules-sheet .mx{top:12px;right:12px}
+.rules-text{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line2);border-radius:14px;padding:18px;font-size:14px;line-height:1.55;scrollbar-width:auto}
+.rules-text h3{font:700 16px var(--body);margin:18px 0 8px;line-height:1.35}.rules-text p{margin:0 0 10px}.rules-text h3:first-of-type{margin-top:8px}
+.rules-review{color:var(--gold-text);font-weight:700}.rules-table{width:100%;border-collapse:collapse;font-size:13px}.rules-table th,.rules-table td{padding:7px 5px;text-align:left;border-bottom:1px solid var(--line)}.rules-table td:last-child{font-variant-numeric:tabular-nums;width:33%}
+.rules-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4}.rules-check input{flex:0 0 auto;width:20px;height:20px;margin-top:1px}.rules-sheet .btn{width:100%;justify-content:center}.rules-sheet .btn:disabled{opacity:.42;cursor:not-allowed;pointer-events:none}.rules-hint{font-size:12px;color:var(--muted)}
+@media(max-width:680px){.rules-sheet{max-height:94vh;max-height:94dvh;padding:20px 16px calc(18px + env(safe-area-inset-bottom,0px));gap:10px}.rules-text{padding:12px}}
 </style>
 </head>
 <body>
@@ -427,11 +438,11 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
     <picture class="hero-picture"><source media="(min-width: 850px)" srcset="hero-hammock-wide.webp"><img class="bgimg" src="hero-hammock-mobile.webp" alt="Уютный A-frame домик в сосновом лесу, гамак и вечерняя подсветка" fetchpriority="high" decoding="async"></picture>
     <div class="nav">
       <a class="logo" href="#top">Глэмпинг в лесу</a>
-      <nav class="menu" aria-label="Разделы"><a href="#houses">Дома</a><a href="#services">Услуги</a><a href="#feel">Впечатления</a><a href="#gallery">Галерея</a><a href="#faq">Правила</a><a href="#contacts">Контакты</a></nav>
+      <nav class="menu" aria-label="Разделы"><a href="#houses">Дома</a><a href="#services">Услуги</a><a href="#gallery">Галерея</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
       <div class="nav-r">
-        <a class="tel" href="tel:+79056880611">8 905 688-06-11</a>
+        <div class="tel"><a href="tel:+79601447755">8 960 144-77-55</a><a href="tel:+79056880611">8 905 688-06-11</a></div>
         <button class="theme" id="themeBtn" aria-label="Переключить тему"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-        <a class="btn" href="?znms_widget_open=5921" aria-label="Открыть онлайн-бронирование">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+        <a class="btn" href="#booking-rules" data-book aria-label="Открыть онлайн-бронирование">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
         <button class="burger" id="burger" aria-label="Открыть меню"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </div>
     </div>
@@ -450,7 +461,7 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
 <section style="padding-top:64px">
   <div class="wrap">
     <div class="perks">
-      <div class="perk"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l5 7h-3l4 6h-5v5h-2v-5H6l4-6H7z"/></svg></span><div><b>Сосново-лиственный лес</b><span>Зона рекреации, предназначена для отдыха и оздоровления</span></div></div>
+      <div class="perk"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l5 7h-3l4 6h-5v5h-2v-5H6l4-6H7z"/></svg></span><div><b>Сосново-лиственный лес</b><span>Природная территория для отдыха и оздоровления</span></div></div>
       <div class="perk"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6"/></svg></span><div><b>Новые дома</b><span>Всё для комфортного отдыха на природе</span></div></div>
       <div class="perk"><span class="ico"><svg viewBox="0 0 24 24"><path d="M8 3c-1 2 1 3 0 5M12 3c-1 2 1 3 0 5M16 3c-1 2 1 3 0 5M4 12h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/></svg></span><div><b>Баня рядом</b><span>В двух шагах от домов</span></div></div>
       <div class="perk"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></span><div><b>Круглый год</b><span>Тёплые дома и беседки, прокат квадроциклов</span></div></div>
@@ -463,7 +474,7 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
   <div class="wrap">
     <div class="head">
       <h2>Наши дома</h2>
-      <p class="lead">Нажмите на фото, чтобы посмотреть интерьер. Свободные даты и окончательную цену уточняйте в модуле бронирования.</p>
+      <p class="lead">Нажмите на фото, чтобы посмотреть интерьер. Свободные даты и окончательную цену уточняйте в модуле бронирования. Базовая цена включает двух гостей; каждый дополнительный гость от 6 лет — 1 000 ₽ за сутки. Дети до 5 лет включительно бесплатно и учитываются во вместимости дома. Предоплата — 30%.</p>
     </div>
     <div class="cards duo">
       <article class="card">
@@ -471,18 +482,19 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
         <div class="body">
           <h3>A-frame</h3>
           <div class="specs"><span>до 4 гостей</span><span>дом-студия</span><span>панорамный вид на лес</span></div>
-          <p>Треугольный дом для пары или небольшой компании: двуспальная кровать наверху, диван-кровать, кухня с кофемашиной, терраса с видом на лес.</p>
-          <div class="cfoot"><div><small>от</small><b>8 000 ₽</b><small>за ночь на двоих,<br>далее +1&nbsp;000&nbsp;₽/гость</small></div><a class="btn" href="?znms_widget_open=5921" aria-label="Открыть онлайн-бронирование">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+          <p>Двуспальная кровать на втором этаже и раскладной диван в гостиной: до 4 гостей. Кухня с капсульной кофемашиной, обеденный стол на 4 персоны, санузел, Wi-Fi и кондиционер.</p>
+          <button class="inc-btn" data-inc="0">Что входит в аренду <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="cfoot"><div><small>от</small><b>7 000 ₽</b><small>за сутки за двоих<br>точная цена при бронировании</small></div><a class="btn" href="#booking-rules" data-book aria-label="Забронировать A-frame">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
         </div>
       </article>
       <article class="card">
         <button class="ph zoomable" data-set="b" aria-label="Фото Barnhouse"><img src="hero-barn.jpg" alt="Barnhouse вечером с гирляндами" loading="lazy"><span class="tag">Barnhouse</span><span class="cnt">7 фото</span></button>
         <div class="body">
           <h3>Barnhouse</h3>
-          <div class="specs"><span>до 8 гостей</span><span>3 спальни</span><span>стол на 6–8 гостей</span></div>
-          <p>Просторный дом для большой компании: три спальни, кухня-гостиная с большим столом и терраса с гирляндами для долгих вечеров.</p>
+          <div class="specs"><span>до 8 гостей</span><span>3 спальни</span><span>стол на 6 персон</span></div>
+          <p>Три отдельные спальни с двуспальными кроватями и раскладной диван в кухне-гостиной: до 8 гостей. Кухня с зерновой кофемашиной, обеденный стол на 6 персон, санузел, Wi-Fi и кондиционер.</p>
           <button class="inc-btn" data-inc="1">Что входит в аренду <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <div class="cfoot"><div><small>от</small><b>10 000 ₽</b><small>за ночь на двоих,<br>далее +1&nbsp;000&nbsp;₽/гость</small></div><a class="btn" href="?znms_widget_open=5921" aria-label="Открыть онлайн-бронирование">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+          <div class="cfoot"><div><small>от</small><b>10 000 ₽</b><small>за сутки за двоих<br>точная цена при бронировании</small></div><a class="btn" href="#booking-rules" data-book aria-label="Забронировать Barnhouse">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
         </div>
       </article>
     </div>
@@ -501,18 +513,18 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
         <button class="ph zoomable" data-set="q" aria-label="Посмотреть фотографии квадроциклов (5 фото)"><img src="atv-cover.webp" alt="Два квадроцикла на осенней лесной тропе" loading="lazy" decoding="async"><span class="tag">Квадроциклы</span><span class="cnt">5 фото</span></button>
         <div class="body">
           <h3>Прокат квадроциклов</h3>
-          <div class="specs"><span>с инструктором</span><span>по лесным тропам</span><span>круглый год</span></div>
-          <p>Маршруты только по лесу, никаких дорог. Адреналин днём, баня и тишина вечером.</p>
-          <div class="cfoot"><div><b>3 000 ₽</b><small>за час с человека</small></div><a class="btn" href="tel:+79056880611">Позвонить <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+          <div class="specs"><span>с инструктором</span><span>по лесным тропам</span><span>круглый год</span><span>в светлое время суток</span></div>
+          <p>Прогулки на квадроциклах по лесным маршрутам с инструктором. Прокат доступен в светлое время суток. Предоплата — 15%.</p>
+          <div class="cfoot"><div><b>3 000 ₽</b><small>за час</small></div><a class="btn" href="tel:+79601447755">Позвонить <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
         </div>
       </article>
       <article class="card">
-        <button class="ph zoomable" data-set="c" aria-label="Посмотреть фотографии беседки (5 фото)"><img src="gazebo-cover.webp" alt="Беседка с кирпичным грилем, столом и остеклением" loading="lazy" decoding="async"><span class="tag">Беседки</span><span class="cnt">5 фото</span></button>
+        <button class="ph zoomable" data-set="c" aria-label="Посмотреть фотографии беседки (5 фото)"><img src="gazebo-real-dining.webp" alt="Беседка со столом, деревянными лавками и печью-камином" loading="lazy" decoding="async"><span class="tag">Беседки</span><span class="cnt">5 фото</span></button>
         <div class="body">
           <h3>Беседки</h3>
-          <div class="specs"><span>гриль</span><span>подогрев</span><span>10:00–22:00</span></div>
-          <p>Беседки с грилем работают круглый год. Можно арендовать на несколько часов и без проживания.</p><p style="font-size:12px;opacity:.66;margin-top:7px">Остекление на фото — визуализация будущего оформления.</p>
-          <div class="cfoot"><div><small>от</small><b>800 ₽</b><small>за час</small></div><a class="btn" href="tel:+79056880611">Позвонить <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+          <div class="specs"><span>печь-камин</span><span>отопление</span><span>холодная и горячая вода</span><span>10:00–22:00</span></div>
+          <p>Беседки с печью-камином, отоплением, холодной и горячей водой работают круглый год. Можно арендовать на несколько часов и без проживания. Предоплата — 50%.</p>
+          <div class="cfoot"><div><small>от</small><b>800 ₽</b><small>за час</small></div><a class="btn" href="tel:+79601447755">Позвонить <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
         </div>
       </article>
       <article class="card">
@@ -520,8 +532,8 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
         <div class="body">
           <h3>Баня</h3>
           <div class="specs"><span>до 6 гостей</span><span>от 3 часов</span><span>рядом с домами</span></div>
-          <p>Баня для компании в двух шагах от домов. После парилки сразу на свежий воздух.</p>
-          <div class="cfoot"><div><small>от</small><b>1 000 ₽</b><small>за час</small></div><a class="btn" href="tel:+79056880611">Позвонить <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+          <p>Баня до 6 гостей. Одноразовые тапочки и банные простыни входят в стоимость; можно пользоваться банными вениками. Бронирование от 3 часов, только для проживающих гостей. Предоплата — 30%.</p>
+          <div class="cfoot"><div><small>от</small><b>1 000 ₽</b><small>за час</small></div><a class="btn" href="tel:+79601447755">Позвонить <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
         </div>
       </article>
     </div>
@@ -542,27 +554,14 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
     <div class="ph zoomable"><img src="dinner-view.jpg" alt="Ужин при свечах с видом на сосновый лес" loading="lazy"></div>
     <div class="txt">
       <h2>Место, куда хочется вернуться</h2>
-      <p class="lead">«Медвежий угол» расположен в зоне рекреации в Грязинском районе. Вокруг сосны, рядом водоём и пляж. Дома новые и чистые. Мангал и шампура уже ждут.</p>
+      <p class="lead">«Медвежий угол» расположен в лесу в Грязинском районе. Вокруг сосны, рядом водоём и пляж. Дома новые и чистые. Мангал и шампуры уже ждут.</p>
       <div><a class="btn line" href="#gallery">Смотреть галерею</a></div>
       <div class="party">
         <span class="chip">Праздник под ключ</span>
         <h3>Свидание, день рождения или предложение</h3>
         <p>Свечи, цветы и красивая сервировка. Всё подготовим к вашему приезду, вам останется только праздновать.</p>
-        <a class="btn" href="tel:+79056880611">Обсудить праздник <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+        <a class="btn" href="tel:+79601447755">Обсудить праздник <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- 4. ВПЕЧАТЛЕНИЯ -->
-<section class="sec" id="feel" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><h2>Что вы здесь почувствуете</h2><p class="lead">Прогулки, баня, вечера у огня и разговоры, на которые в городе вечно не хватает времени.</p></div>
-    <div class="exp">
-      <div class="ex" style="grid-column:span 7"><img src="hammock.jpg" alt="Гамак между соснами" loading="lazy"><div class="in"><h3>Единение с лесом</h3><p>Гамак между деревьями, водоём и пляж рядом. Утром будят птицы, а не будильник.</p></div></div>
-      <div class="ex" style="grid-column:span 5"><img src="match.jpg" alt="Зажигают свечи на столе с пионами" loading="lazy"><div class="in"><h3>Тёплый вечер</h3><p>Свечи, пионы, ужин в кругу своих. Поможем с декором к свиданию или празднику.</p></div></div>
-      <div class="ex" style="grid-column:span 5"><img src="coffee.jpg" alt="Кофемашина наливает кофе" loading="lazy"><div class="in"><h3>Всё уже готово</h3><p>Свежее бельё, кофе в кофемашине, мангал и шампуры. Вы приезжаете отдыхать.</p></div></div>
-      <div class="ex" style="grid-column:span 7"><img src="toast.jpg" alt="Две подруги на террасе A-frame с бокалами" loading="lazy"><div class="in"><h3>Время для своих</h3><p>Разговоры до заката на террасе. Никто не торопит, а городской шум остаётся далеко.</p></div></div>
     </div>
   </div>
 </section>
@@ -582,7 +581,7 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
     <div class="head"><h2>Как забронировать</h2></div>
     <div class="steps">
       <div class="st"><i>1</i><b>Выберите домик</b><span>Посмотрите фотографии A&#8209;frame или Barnhouse и нажмите «Забронировать».</span></div>
-      <div class="st"><i>2</i><b>Свободные даты</b><span>В модуле «Бронируй Онлайн» выберите нужный дом, даты и количество гостей.</span></div>
+      <div class="st"><i>2</i><b>Свободные даты</b><span>В модуле «Бронируй Онлайн» укажите даты и состав гостей. Выбранный дом появится первым, если он свободен.</span></div>
       <div class="st"><i>3</i><b>Оформление</b><span>Проверьте актуальную цену и условия оплаты, затем завершите бронирование.</span></div>
       <div class="st"><i>4</i><b>Заезд</b><span>В день заезда подписываем договор, остаток оплачиваете на месте. Заезд с 15:00 до 16:00.</span></div>
     </div>
@@ -613,7 +612,7 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
           <button class="store" data-os="ios"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="3"/><path d="M10.5 5.5h3"/></svg><span><small>Установить</small>на iPhone</span><em class="soon">скоро</em></button>
           <button class="store" data-os="android"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M11 18.5h2"/></svg><span><small>Установить</small>на Android</span><em class="soon">скоро</em></button>
         </div>
-        <p class="appx-note soon-only" id="appNote">Запускаем совсем скоро. А пока забронировать дом можно по телефону <a href="tel:+79056880611">8 905 688-06-11</a>.</p>
+        <p class="appx-note soon-only" id="appNote">Запускаем совсем скоро. А пока забронировать дом можно по телефону <a href="tel:+79601447755">8 960 144-77-55</a> или <a href="tel:+79056880611">8 905 688-06-11</a>.</p>
         <div class="appx-qr live-only"><div class="qr" id="appQr" aria-hidden="true"></div><span>Наведите камеру телефона на код, чтобы открыть приложение.</span></div>
       </div>
     </div>
@@ -623,7 +622,7 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
 <!-- вопросы -->
 <section class="sec" id="faq" style="padding-top:0">
   <div class="wrap faq-wrap">
-    <div><h2>Правила и вопросы</h2><p class="lead" style="margin-top:16px">Немного правил, чтобы отдых был спокойным для всех гостей.</p></div>
+    <div><h2>Часто задаваемые вопросы</h2><p class="lead" style="margin-top:16px">Ответы на основные вопросы о бронировании и отдыхе.</p></div>
     <div class="qa" id="qa"></div>
   </div>
 </section>
@@ -633,14 +632,14 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
   <img src="aframe-bokeh.jpg" alt="A-frame вечером под гирляндой" loading="lazy">
   <div class="in">
     <h2>Готовы к тишине?</h2>
-    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="tel:+79056880611">8 905 688-06-11 <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="btn line" href="tel:+79601447755">8 960 144-77-55</a></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="tel:+79601447755">8 960 144-77-55 <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="btn line" href="tel:+79056880611">8 905 688-06-11</a></div>
     <div class="fgrid">
       <div><div class="k">Адрес</div><div>Липецкая обл., Грязинский р-н, Ленинский лесхоз, ул. 78-й Квартал</div></div>
       <div><div class="k">Как доехать</div><a href="https://yandex.ru/maps/?text=%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B6%D0%B8%D0%B9%20%D1%83%D0%B3%D0%BE%D0%BB%20%D0%93%D1%80%D1%8F%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD" target="_blank" rel="noopener">Открыть в Яндекс Картах</a></div>
       <div><div class="k">Почта</div><a href="mailto:ugol.medv@yandex.ru">ugol.medv@yandex.ru</a></div>
       <div><div class="k">Заезд и выезд</div><div>с 15:00 до 16:00, до 12:00</div></div>
     </div>
-    <div class="legal"><span>© 2026 Медвежий угол · ИП Лопатин Александр Юрьевич · ИНН 482600867224 · ОГРНИП 323480000037751</span><span class="docs"><a href="oferta.html">Договор-оферта</a><a href="oplata.html">Оплата и возврат</a><a href="privacy.html">Конфиденциальность</a></span></div>
+    <div class="legal"><span>© 2026 Медвежий угол · ИП Лопатин Александр Юрьевич · ИНН 482600867224 · ОГРНИП 323480000037751</span><span class="docs"><a href="#booking-rules" data-book>Правила проживания</a><a href="oferta.html">Договор-оферта</a><a href="oplata.html">Оплата и возврат</a><a href="privacy.html">Конфиденциальность</a></span></div>
   </div>
 </section>
 
@@ -651,11 +650,19 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
     <div class="mbody">
       <div class="mh">Что входит в аренду</div>
       <div class="inc" id="imList"></div>
-      <a class="btn" id="imBook" href="?znms_widget_open=5921" aria-label="Открыть онлайн-бронирование">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      <a class="btn" id="imBook" href="#booking-rules" data-book aria-label="Открыть онлайн-бронирование">Забронировать <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
     </div>
   </div>
 </div>
 
+<div class="modal" id="booking-rules" hidden role="dialog" aria-modal="true" aria-labelledby="rulesTitle"><div class="sheet rules-sheet"><button type="button" class="mx" id="rulesX" aria-label="Закрыть правила"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h2 id="rulesTitle">Правила проживания</h2><p class="rules-hint" id="rulesHint" aria-live="polite">Прокрутите правила до конца, чтобы подтвердить согласие.</p><div class="rules-text" id="rulesText" tabindex="0" aria-label="Текст правил проживания"><p class="rules-review">Проект для согласования владельцем. Условия договора и приложения требуют проверки до публикации.</p>
+<h3>1. Заезд, выезд и оплата</h3><p>Заезд с 15:00 до 16:00, выезд до 12:00. Предоплата за дом — 30%, оставшаяся сумма оплачивается при заселении. Отдельно вносится обеспечительный платёж 5 000 ₽. При отсутствии ущерба он возвращается после завершения уборки.</p><p>Базовая стоимость включает двух гостей. Дополнительный оплачиваемый гость — 1 000 ₽ за сутки. Дети до 5 лет включительно бесплатно, с 6 лет — наравне со взрослыми; все дети учитываются во вместимости. Максимум 4 гостя в A-frame и 8 в Barnhouse. Состав гостей согласовывается при бронировании.</p>
+<h3>2. Права и обязанности сторон</h3><p>Арендодатель передаёт дом и имущество в пригодном для использования состоянии, с исправными системами водоснабжения, отопления и электроснабжения. Гость вправе пользоваться домом в течение срока аренды и требовать устранения неисправностей, возникших не по его вине. При заезде подписывается договор, подтверждающий приём имущества.</p>
+<h3>3. Правила проживания</h3><p>Дом используется для проживания согласованного количества гостей, без передачи в субаренду. Необходимо поддерживать чистоту и исправное состояние имущества, соблюдать пожарную безопасность и обеспечивать её соблюдение всеми присутствующими. Курение в доме запрещено. Проживание с животными, шум, самовольная организация спальных мест и палаток, пребывание сверх согласованного количества гостей, использование уличной обуви в доме и домашней мебели на улице не допускаются согласно условиям договора и приложения. О повреждении имущества необходимо немедленно сообщить администрации. При выезде дом и имущество возвращаются в надлежащем состоянии.</p>
+<h3>4. Ответственность и обеспечительный платёж</h3><p>В исходном договоре предусмотрено возмещение ущерба, причинённого арендатором и сопровождающими лицами, в том числе по неосторожности. Обеспечительный платёж не ограничивает размер ответственности и засчитывается в счёт задолженности и компенсации. За просрочку оплаты или компенсации исходный договор предусматривает пеню 1% от задолженности за каждый день. Стоимость дома с имуществом при полном или почти полном уничтожении в исходном договоре указана как 5 000 000 ₽. В нём также содержится условие об отсутствии ответственности арендодателя за оставленные вещи, ценности, документы и припаркованный транспорт.</p><p>В исходном договоре предусмотрено немедленное выселение при нарушениях (несогласованное количество людей, шум, драки, жалобы соседей и т. п.) без возврата оплаты. Это положение, как и положения о пенях и фиксированных штрафах, требует юридической проверки.</p>
+<h3>5. Отмена и продление</h3><p>Исходный договор содержит условие о невозврате оплаченной суммы при досрочном расторжении по инициативе арендатора, кроме форс-мажора. Условие требует проверки и согласования с действующими условиями отмены до публикации. Продление возможно по соглашению сторон при дополнительной оплате и отсутствии оплаченной брони на последующий период.</p>
+<h3>6. Прочие условия</h3><p>Споры предлагается урегулировать переговорами. Исходный договор указывает рассмотрение споров по месту нахождения арендодателя; это условие требует проверки. Бумажный договор составляется в двух экземплярах и предусматривает вступление в силу с момента полной оплаты аренды. Интернет-согласие не заменяет бумажный договор без утверждения соответствующих условий.</p>
+<h3>Приложение № 1. Стоимость возмещения повреждённого имущества и штрафы</h3><p>Суммы перенесены из представленного приложения для согласования; порядок применения требует юридической проверки.</p><table class="rules-table"><thead><tr><th>Наименование</th><th>Сумма, ₽</th></tr></thead><tbody><tr><td>Утеря/порча ключа</td><td>5 000</td></tr><tr><td>Проживание с животными</td><td>10 000</td></tr><tr><td>Курение в доме</td><td>5 000</td></tr><tr><td>Шум</td><td>10 000</td></tr><tr><td>Самовольная организация спальных мест, палаток</td><td>30 000</td></tr><tr><td>Количество гостей превышает оплаченное и согласованное с администрацией</td><td>30 000 либо досрочное прекращение договора</td></tr><tr><td>Полотенце малое</td><td>300</td></tr><tr><td>Полотенце большое</td><td>800</td></tr><tr><td>Постельное бельё</td><td>4 000</td></tr><tr><td>Телевизор</td><td>50 000</td></tr><tr><td>СВЧ</td><td>15 000</td></tr><tr><td>Чайник</td><td>3 000</td></tr><tr><td>Холодильник</td><td>45 000</td></tr><tr><td>Пульт</td><td>5 000</td></tr><tr><td>Стол</td><td>12 000</td></tr><tr><td>Окно</td><td>60 000</td></tr><tr><td>Москитная сетка</td><td>2 000</td></tr><tr><td>Диван</td><td>55 000</td></tr><tr><td>Посуда</td><td>100–5 000</td></tr><tr><td>Шкаф для одежды</td><td>8 000</td></tr><tr><td>Резиновые коврики</td><td>3 000</td></tr><tr><td>Зеркало круглое</td><td>10 000</td></tr><tr><td>Входная дверь</td><td>90 000</td></tr><tr><td>Дверная ручка (замок)</td><td>6 000</td></tr><tr><td>Ручка (замок) межкомнатной двери</td><td>5 000</td></tr><tr><td>Смеситель в душе</td><td>12 000</td></tr><tr><td>Туалетные аксессуары</td><td>3 000</td></tr><tr><td>Стул деревянный</td><td>5 500</td></tr><tr><td>Швабра плоская</td><td>1 000</td></tr><tr><td>Ведро пластиковое</td><td>500</td></tr><tr><td>Прикроватная тумбочка</td><td>5 000</td></tr><tr><td>Кровать</td><td>30 000</td></tr><tr><td>Матрас</td><td>18 000</td></tr><tr><td>Жалюзи</td><td>3 000</td></tr><tr><td>Электрическая варочная панель</td><td>20 000</td></tr><tr><td>Кухонный гарнитур</td><td>100 000</td></tr><tr><td>Приставка ТВ</td><td>12 000</td></tr><tr><td>Межкомнатная дверь</td><td>17 000</td></tr><tr><td>Фен</td><td>3 000</td></tr><tr><td>Светильник / люстра</td><td>12 000</td></tr><tr><td>Конвектор</td><td>10 000</td></tr><tr><td>Урна уличная пластиковая</td><td>2 000</td></tr><tr><td>Контейнер мусорный уличный</td><td>5 000</td></tr><tr><td>Мебель уличная (пластик)</td><td>65 000</td></tr><tr><td>Перемещение по дому в уличной обуви</td><td>3 000</td></tr><tr><td>Использование домашней мебели на улице</td><td>5 000</td></tr></tbody></table><p>Ущерб имуществу, не указанному в списке, оценивается по факту повреждения.</p></div><label class="rules-check"><input type="checkbox" id="rulesAgree" disabled>Я ознакомился с правилами проживания и условиями аренды и согласен с ними.</label><button class="btn" type="button" id="rulesGo" disabled>Перейти к бронированию <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></button></div></div>
 <div class="modal" id="am" hidden role="dialog" aria-modal="true" aria-labelledby="amTitle">
   <div class="sheet asheet">
     <button class="mx" id="amX" aria-label="Закрыть окно установки"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -671,8 +678,9 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
 
 <div class="drawer" id="drawer" hidden role="dialog" aria-label="Меню">
   <button class="x" id="drawerX" aria-label="Закрыть меню"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <a href="#houses">Дома</a><a href="?znms_widget_open=5921">Бронирование</a><a href="#services">Услуги</a><a href="#feel">Впечатления</a><a href="#gallery">Галерея</a><a href="#faq">Правила</a><a href="#contacts">Контакты</a>
-  <a href="tel:+79056880611" style="color:var(--gold-text)">8 905 688-06-11</a>
+  <a href="#houses">Дома</a><a href="#booking-rules" data-book>Бронирование</a><a href="#services">Услуги</a><a href="#gallery">Галерея</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+  <a href="tel:+79601447755" style="color:var(--gold-text)">8 960 144-77-55</a>
+  <a href="tel:+79056880611">8 905 688-06-11</a>
 </div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-label="Просмотр фото">
@@ -685,29 +693,6 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
 <!-- «Бронируй Онлайн»: официальная загрузка и модуль №5921.
      Встроенный калькулятор сайта не используется: цены и доступность — в PMS. -->
 <div id="znms-widget-1"></div>
-<script src="https://widget.bronirui-online.ru/js/app.js" type="text/javascript"></script>
-<script>
-  // Настройки по коду установки из личного кабинета «Бронируй Онлайн».
-  if (window.znmsWidget && typeof window.znmsWidget.init === 'function') {
-    window.znmsWidget.init('#znms-widget-1', {
-      moduleId: 5921,
-      index: 0,
-      widget: {
-        zIndex: 2000,
-        position: { top: '100px' },
-        mobile: {
-          absolute: false,
-          position: { top: '100px' }
-        },
-        button: {
-          position: { bottom: '50px', left: '50px', right: '50px' }
-        }
-      }
-    });
-  } else {
-    console.warn('«Бронируй Онлайн»: внешний скрипт не загрузился.');
-  }
-</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -731,6 +716,23 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
   // Онлайн-бронирование подключено напрямую через ссылки
   // ?znms_widget_open=5921 и официальный модуль «Бронируй Онлайн».
   // Актуальные цены и занятость проверяются только в модуле.
+
+
+  // Agreement gates all site booking buttons. Authorization is session-local, not an auditable legal record.
+  var rulesModal=$('booking-rules'),rulesText=$('rulesText'),rulesAgree=$('rulesAgree'),rulesGo=$('rulesGo'),rulesHint=$('rulesHint'),rulesLast=null,rulesReached=false;
+  var bookingURL='https://bronirui.online/medvezhiy-ugol';
+  var bookingQuery=new URLSearchParams(location.search),requested=bookingQuery.get('znms_widget_open')==='5921',approved=false;
+  if(requested){try{approved=sessionStorage.getItem('mu-rules-pass')==='1';sessionStorage.removeItem('mu-rules-pass')}catch(e){}}
+  function updateRules(){if(rulesText.scrollHeight-rulesText.clientHeight-rulesText.scrollTop<=3)rulesReached=true;rulesAgree.disabled=!rulesReached;rulesGo.disabled=!(rulesReached&&rulesAgree.checked);rulesHint.textContent=rulesReached?'Отметьте согласие, чтобы продолжить.':'Прокрутите правила до конца, чтобы подтвердить согласие.'}
+  function openRules(trigger){rulesLast=trigger||document.activeElement; if(!$('im').hidden)closeInc();if(!$('drawer').hidden)closeDrawer();rulesModal.hidden=false;document.body.style.overflow='hidden';rulesReached=false;rulesAgree.checked=false;rulesAgree.disabled=true;rulesGo.disabled=true;rulesText.scrollTop=0;updateRules();$('rulesX').focus();requestAnimationFrame(updateRules)}
+  function closeRules(){rulesModal.hidden=true;document.body.style.overflow='';if(rulesLast&&rulesLast.getClientRects().length)rulesLast.focus()}
+  rulesText.addEventListener('scroll',updateRules,{passive:true});rulesAgree.addEventListener('change',updateRules);$('rulesX').onclick=closeRules;
+  rulesModal.addEventListener('click',function(e){if(e.target===rulesModal)closeRules()});
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-book]');if(!a)return;e.preventDefault();openRules(a)},true);
+  document.addEventListener('keydown',function(e){if(rulesModal.hidden)return;if(e.key==='Escape'){e.preventDefault();closeRules()}if(e.key==='Tab'){var f=Array.from(rulesModal.querySelectorAll('button:not(:disabled),[tabindex="0"],input:not(:disabled)'));if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus()}}});
+  rulesGo.onclick=function(){if(!rulesReached||!rulesAgree.checked)return;try{sessionStorage.setItem('mu-rules-pass','1');var u=new URL(location.href);u.searchParams.set('znms_widget_open','5921');u.searchParams.delete('znms_category');u.searchParams.delete('znms_rate');u.hash='';location.assign(u.href)}catch(e){location.assign(bookingURL)}};
+  function loadBooking(){var sc=document.createElement('script');sc.src='https://widget.bronirui-online.ru/js/app.js';sc.onload=function(){try{if(!window.znmsWidget||typeof window.znmsWidget.init!=='function')throw Error('widget');window.znmsWidget.init('#znms-widget-1',{moduleId:5921,index:0,widget:{zIndex:2000,position:{top:'100px'},mobile:{absolute:false,position:{top:'100px'}},button:{position:{bottom:'50px',left:'50px',right:'50px'}}}})}catch(e){location.assign(bookingURL)}};sc.onerror=function(){location.assign(bookingURL)};document.head.appendChild(sc)}
+  if(approved)loadBooking();else if(requested)requestAnimationFrame(function(){openRules()});
 
   // приложение. Когда приложение переедет на российский сервер: live:true и новая ссылка в url
   var APP={url:'https://se3yaa.github.io/medvezhiy-ugol/',live:false};
@@ -761,19 +763,16 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
   }
 
   // вопросы
-  var FAQ=[['Можно с питомцами?','К сожалению, нет: с животными на базу нельзя. Штраф за нарушение 10 000 ₽.'],['Есть мангал и шампуры?','Да, всё есть. Приезжайте с мясом, остальное найдётся.'],['Можно устроить праздник?','Да, поможем с декором для дня рождения, предложения или годовщины.'],['Можно устроить шумную вечеринку?','Шумные вечеринки возможны до 22:00 и только если вы бронируете оба дома сразу. Штраф за нарушение 10 000 ₽.'],['Во сколько заезд и выезд?','Заезд с 15:00 до 16:00, выезд до 12:00. Ранний заезд или поздний выезд +2 000 ₽.'],['Нужна ли предоплата и можно ли отменить бронь?','Для подтверждения брони вносится предоплата 30%, остаток — при заезде. При отмене не позднее чем за 7 дней до заезда предоплата возвращается полностью, при более поздней отмене удерживаем не больше стоимости одних суток. Подробно — на странице «Оплата и возврат» внизу сайта.'],['Можно поставить палатку или позвать друзей?','На территории только гости, указанные в брони. Палатки и дополнительные спальные места запрещены.']];
+  var FAQ=[["Можно с питомцами?", "Проживание с животными не предусмотрено правилами."], ["Есть мангал и шампуры?", "Да, мангал и шампуры есть у домов."], ["Можно устроить праздник?", "Да, поможем с декором для дня рождения, предложения или годовщины."], ["Можно устроить шумную вечеринку?", "Соблюдайте тишину и порядок; условия проведения мероприятий согласуйте с администрацией."], ["Во сколько заезд и выезд?", "Заезд с 15:00 до 16:00, выезд до 12:00. Ранний заезд и поздний выезд согласовываются отдельно."], ["Как рассчитывается стоимость проживания?", "A-frame — от 7 000 ₽, Barnhouse — от 10 000 ₽ за сутки за двоих. Каждый дополнительный оплачиваемый гость — 1 000 ₽ за сутки."], ["Как размещаются дети?", "Дети до 5 лет включительно проживают бесплатно, с 6 лет учитываются при расчёте стоимости как взрослые. Все дети учитываются в максимальной вместимости: 4 гостя в A-frame и 8 в Barnhouse."], ["Какая предоплата и обеспечительный платёж?", "Предоплата: дома и баня — 30%, беседки — 50%, квадроциклы — 15%. При аренде дома отдельно предусмотрен обеспечительный платёж 5 000 ₽, который возвращается после уборки при отсутствии ущерба."], ["Можно ли отменить бронь?", "Условия отмены и возврата уточняйте до оплаты в условиях выбранного тарифа и у администрации."], ["Можно поставить палатку или позвать друзей?", "Количество гостей согласовывается с администрацией. Самовольная организация дополнительных спальных мест и палаток не допускается."]];
   $('qa').innerHTML=FAQ.map(function(f,i){return '<button class="q" aria-expanded="'+(i===0)+'" data-q="'+i+'">'+f[0]+'<i>+</i></button><p class="a"'+(i===0?'':' hidden')+'>'+f[1]+'</p>'}).join('');
   $('qa').onclick=function(e){var b=e.target.closest('.q');if(!b)return;var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);b.nextElementSibling.hidden=o};
 
 
   // что входит в аренду
-  var INC={1:{t:'Barnhouse',img:'hero-barn',cap:'до 8 гостей, 3 спальни',g:[
-    ['Спальные места',['три раздельные спальни, в каждой большая двуспальная кровать с чистым постельным бельём','двуспальный раскладной диван в кухне-гостиной, ещё 2 спальных места']],
-    ['Кухня',['холодильник с морозильной камерой, чайник, индукционная варочная панель на 2 конфорки','посуда чёрного и белого цвета, столовые приборы, стеклянный салатник','три кастрюли разных размеров, сковорода, разделочные доски, шампуры','чашки для эспрессо и для чая или кофе, стаканы, бокалы для красного и белого вина','зерновая кофемашина с зёрнами, чай, соль, сахар, подсолнечное масло, соевый соус, приправы','обеденный стол на 6 персон']],
-    ['Санузел',['душевой уголок, туалет, подвесная тумба с раковиной, бойлер, фен','полотенца, ватные палочки и диски, одноразовые зубные щётки','гель для душа и шампунь, мыло, туалетная бумага, освежитель воздуха']],
-    ['Комфорт',['Wi-Fi, телевизор со Smart TV','конвекторы отопления, тепловая завеса, кондиционер']]]}};
+  var INC={"0": {"t": "A-frame", "img": "aframe-hammock", "cap": "До 4 гостей: кровать на двоих и диван на двоих. Базовый тариф на 2 гостей.", "g": [["Спальные места", ["двуспальная кровать на втором этаже с чистым постельным бельём; спальня соединена с гостиной вторым светом", "двуспальный раскладной диван в гостиной на первом этаже — ещё 2 места"]], ["Кухня и обеденная зона", ["встроенный холодильник, чайник, СВЧ-печь, индукционная варочная панель на 2 конфорки", "белые тарелки, столовые приборы, стеклянный салатник", "три кастрюли разных размеров, сковорода, разделочные доски, шампуры", "чашки для эспрессо и чая/кофе, стаканы, бокалы для белого вина", "капсульная кофемашина с двумя капсулами, чай, соль, сахар, подсолнечное масло, соевый соус, некоторые приправы", "обеденный стол на 4 персоны"]], ["Санузел", ["душевой уголок, туалет, подвесная тумба с раковиной, бойлер, фен", "полотенца, ватные палочки и диски, одноразовые зубные щётки", "диспенсеры с туалетной бумагой, гелем для душа и шампунем; мыло, освежитель воздуха"]], ["Комфорт", ["Wi-Fi, телевизор со Smart TV", "конвекторы отопления, тепловая завеса, кондиционер"]]]}, "1": {"t": "Barnhouse", "img": "hero-barn", "cap": "До 8 гостей: три двуспальные кровати и диван на двоих. Базовый тариф на 2 гостей.", "g": [["Спальные места", ["три отдельные спальни, в каждой большая двуспальная кровать с чистым постельным бельём", "двуспальный раскладной диван в кухне-гостиной — ещё 2 места"]], ["Кухня и обеденная зона", ["холодильник с морозильной камерой, чайник, индукционная варочная панель на 2 конфорки", "чёрные и белые тарелки, столовые приборы, стеклянный салатник", "три кастрюли разных размеров, сковорода, разделочные доски, шампуры", "чашки для эспрессо и чая/кофе, стаканы, бокалы для красного и белого вина", "зерновая кофемашина с зёрнами, чай, соль, сахар, подсолнечное масло, соевый соус, некоторые приправы", "обеденный стол на 6 персон"]], ["Санузел", ["душевой уголок, туалет, подвесная тумба с раковиной, бойлер, фен", "полотенца, ватные палочки и диски, одноразовые зубные щётки", "диспенсеры с туалетной бумагой, гелем для душа и шампунем; мыло, освежитель воздуха"]], ["Комфорт", ["Wi-Fi, телевизор со Smart TV", "конвекторы отопления, тепловая завеса, кондиционер"]]]}};
   var lastI=null;
   function openInc(h){var d=INC[h];if(!d)return;lastI=document.activeElement;$('imImg').src=d.img+'.jpg';$('imImg').alt=d.t;$('imTitle').textContent=d.t;$('imCap').textContent=d.cap;
+    $('imBook').setAttribute('aria-label','Забронировать '+d.t);
     $('imList').innerHTML=d.g.map(function(x){return '<h4>'+x[0]+'</h4><ul>'+x[1].map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul>'}).join('');
     $('im').hidden=false;document.body.style.overflow='hidden';$('imX').focus()}
   function closeInc(){$('im').hidden=true;document.body.style.overflow='';if(lastI)lastI.focus()}
@@ -784,10 +783,10 @@ html.fx .p-c{--y:calc(70px*(1 - var(--ap,1)))}
 
   // галерея и просмотр
   var G=[['match','Вечер начинается'],['chairs-sun','Терраса A-frame'],['candles','Свечи и пионы'],['friends','Разговоры до заката'],['aframe-view','Сосны в окне A-frame'],['coffee','Кофе на рассвете'],['toast','За встречу'],['bath-mirror','Ванная'],['barn-hall','Гостиная Barnhouse'],['hammock','Гамак между соснами'],['aframe-loft','Спальня под крышей'],['bed-curtain','Тишина и лён'],
-         ['barn-dinner','Ужин на компанию'],['terrace','Нарды на террасе'],['garland-night','Гирлянды ночью'],['barn-kitchen','Кухня'],['aframe-flowers','Цветы к приезду'],['grill','Гриль'],['bed-lamp','Свет у кровати'],['bath-shower','Душ'],['barn-garland','Огни Barnhouse'],['aframe-table','Стол в A-frame'],['bulb','Тёплый свет'],['gazebo-flowers','Беседка']];
+         ['barn-dinner','Ужин на компанию'],['terrace','Нарды на террасе'],['garland-night','Гирлянды ночью'],['barn-kitchen','Кухня'],['aframe-flowers','Цветы к приезду'],['gazebo-real-fire.webp','Огонь в печи-камине'],['bed-lamp','Свет у кровати'],['bath-shower','Душ'],['barn-garland','Огни Barnhouse'],['aframe-table','Стол в A-frame'],['bulb','Тёплый свет'],['gazebo-real-dining.webp','Беседка']];
   var SETS={a:[['aframe-hammock','A-frame и гамак'],['chairs-sun','Терраса'],['aframe-view','Сосны в окне'],['aframe-loft','Спальня под крышей'],['aframe-table','Стол у окна'],['aframe-flowers','Цветы к приезду']],
             b:[['hero-barn','Barnhouse вечером'],['dinner-view','Ужин с видом на лес'],['barn-hall','Гостиная'],['barn-dinner','Стол на компанию'],['barn-kitchen','Кухня'],['barn-garland','Огни на террасе'],['bath-mirror','Санузел']],
-            c:[['gazebo-dining.webp','Беседка с грилем и остеклением — визуализация'],['gazebo-seating.webp','Остекление зоны отдыха — визуализация'],['gazebo-grill-room.webp','Кирпичный гриль и стол'],['gazebo-fire.webp','Живой огонь в гриле'],['gazebo-sink.webp','Мойка в беседке']],
+            c:[['gazebo-real-dining.webp','Стол и лавки в беседке'],['gazebo-real-seating.webp','Зона отдыха'],['gazebo-real-stove.webp','Печь-камин и стол'],['gazebo-real-fire.webp','Живой огонь в печи-камине'],['gazebo-real-sink.webp','Мойка в беседке']],
             d:[['bath-sauna.webp','Парилка с деревянными полками'],['bath-lounge.webp','Комната отдыха с большим столом'],['bath-terrace.webp','Терраса с видом на лес'],['bath-stones.webp','Камни в банной печи'],['bath-washroom.webp','Душевая и умывальник'],['bath-lounge-tv.webp','Комната отдыха с телевизором'],['bath-cozy-light.webp','Уютный уголок комнаты отдыха']],
             q:[['atv-forest-pair.webp','Два квадроцикла в сосновом лесу'],['atv-glamping-cabin.webp','Квадроцикл возле домика A-frame'],['atv-lakeside-pair.webp','Квадроциклы у лесного озера'],['atv-lakeside-close.webp','Квадроцикл у воды'],['atv-forest-lights.webp','Квадроцикл под гирляндами']]};
   var more=false,cur=[],ci=0,img=null,last=null;
